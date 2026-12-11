@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "canopy.scenario-data",
+  "title": "Bristol 8 km",
+  "scenario_id": "bristol_8km",
+  "canopy": "https://github.com/CANOPY-WORLD/canopy",
+  "viewer_url": "https://canopy-world.github.io/canopy/viewer/3d/",
+  "snapshots": [
+    {
+      "id": "bristol-8km-tabs-008",
+      "manifest": "snapshots/bristol-8km-tabs-008/manifest.json",
+      "sha256": "dd48d9197d46eada7e3a0e1be7be0d48367860b2542cd39a4686de9039b46893",
+      "bytes": 602002405,
+      "files": 2218
+    }
+  ]
+}
